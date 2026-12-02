@@ -82,8 +82,14 @@ if (-not $SkipSource) {
             git add -A
             git commit -m "feat: 英语幼儿乐园（含网页版 / iPad 添加到主屏幕）" --allow-empty
         }
-        $existing = gh repo view "$login/$Repo" --json name 2>$null
-        if (-not $existing) {
+        # 仓库不存在时 gh 会往 stderr 报错，这里同样临时放开 ErrorActionPreference
+        $prevEap2 = $ErrorActionPreference
+        $ErrorActionPreference = "Continue"
+        gh repo view "$login/$Repo" --json name 2>$null | Out-Null
+        $repoExists = ($LASTEXITCODE -eq 0)
+        $ErrorActionPreference = $prevEap2
+
+        if (-not $repoExists) {
             Invoke-Step "创建仓库 $login/$Repo（$Visibility）" {
                 gh repo create "$login/$Repo" "--$Visibility" `
                     --description "英语幼儿乐园：面向小学 1-5 年级的英语启蒙 App + 网页版（iPad 可添加到主屏幕）" `
