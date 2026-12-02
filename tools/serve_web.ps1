@@ -1,4 +1,4 @@
-# 在本机启动一个静态服务器，方便在同一 Wi-Fi 下的 iPad 上试玩网页版。
+﻿# 在本机启动一个静态服务器，方便在同一 Wi-Fi 下的 iPad 上试玩网页版。
 #
 # 用法（在项目根目录执行）：
 #   powershell -ExecutionPolicy Bypass -File tools\serve_web.ps1

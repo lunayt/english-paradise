@@ -1,4 +1,4 @@
-# 把网页版发布到 GitHub Pages（免费 HTTPS，静态托管，无后端）。
+﻿# 把网页版发布到 GitHub Pages（免费 HTTPS，静态托管，无后端）。
 #
 # 前置条件（只需做一次）：
 #   1. 本机已安装 GitHub CLI：gh --version
@@ -36,8 +36,12 @@ function Invoke-Step($text, [scriptblock]$action) {
     if ($LASTEXITCODE -ne 0 -and $null -ne $LASTEXITCODE) { throw "步骤失败：$text" }
 }
 
-# 1) 检查 gh 登录状态
-$authCheck = gh auth status 2>&1 | Out-String
+# 1) 检查 gh 登录状态（未登录时 gh 会把提示写到 stderr，
+#    这里临时放开 ErrorActionPreference，避免被当成致命错误中断脚本）
+$prevEap = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
+$authCheck = (gh auth status 2>&1 | Out-String)
+$ErrorActionPreference = $prevEap
 if ($authCheck -notmatch "Logged in to github.com") {
     Write-Host "还没登录 GitHub。请先在 PowerShell 里执行一次：" -ForegroundColor Yellow
     Write-Host "    gh auth login" -ForegroundColor Yellow
@@ -46,6 +50,9 @@ if ($authCheck -notmatch "Logged in to github.com") {
 }
 $login = (gh api user --jq .login).Trim()
 Write-Host "已登录：$login，目标仓库：$login/$Repo"
+
+# 让 git 复用 gh 的凭据（HTTPS 推送时不再要求输密码）
+gh auth setup-git | Out-Null
 
 # 2) 构建（子路径部署必须指定 base-href，否则资源 404 白屏）
 if (-not $SkipBuild) {
@@ -84,7 +91,6 @@ if (-not $SkipSource) {
         } else {
             Invoke-Step "推送源码到 main" { git push -u origin main }
         }
-        gh auth setup-git | Out-Null
     }
     finally {
         Pop-Location

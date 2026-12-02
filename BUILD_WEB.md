@@ -47,10 +47,39 @@ powershell -ExecutionPolicy Bypass -File tools\serve_web.ps1
 
 | 方式 | 说明 |
 |---|---|
+| GitHub Pages（一条命令） | 见下方「3.1」，免费 HTTPS，国外访问稳定 |
 | 公司/个人已有的静态服务器 | 直接把文件丢进站点根目录，无需任何配置 |
 | 对象存储 + CDN（阿里云 OSS、腾讯云 COS 等） | 开启静态网站托管，上传全部文件；国内访问快 |
 | Cloudflare Pages / Netlify / Vercel | 拖拽 zip 上传即可，自带 HTTPS |
-| GitHub Pages | 推到仓库后开启 Pages（注意仓库需公开，链接即公开） |
+
+### 3.1 发布到 GitHub Pages
+
+```powershell
+gh auth login      # 只需一次（选 GitHub.com → HTTPS → 用浏览器授权）
+powershell -ExecutionPolicy Bypass -File tools\deploy_github_pages.ps1
+#   默认仓库名 english-paradise（公开），可用 -Repo 改名、-Visibility private 改私有
+#   -SkipSource：只发网页版，不推源码
+```
+
+脚本会自动完成：按 `/<仓库名>/` 重新构建（子路径部署必须，否则白屏）→ 源码推 `main` →
+构建产物以「单次提交 + 强制推送」发到 `gh-pages`（仓库不会随版本数膨胀）→ 开启 Pages 并打印网址：
+
+```text
+https://<你的用户名>.github.io/<仓库名>/
+```
+
+> **国内访问提醒**：`github.io` 在国内经常慢或间歇性打不开。孩子每天用的话，
+> 建议同时放一份到国内静态托管（对象存储 + CDN），把那个地址添加到主屏幕。
+>
+> 根域名部署（比如自己的域名、OSS 根目录）不用改参数，默认 `-BaseHref /` 就是对的；
+> 只有部署到 `https://域名/子路径/` 时才需要用 `tools\build_web.ps1 -BaseHref /子路径/`。
+
+### 3.2 手动上传
+
+也可以把 `release\english-paradise-web.zip` 直接解压上传，注意两点：
+
+- 若是**子路径**（`https://域名/子路径/`），必须用 `tools\build_web.ps1 -BaseHref /子路径/` 重新构建；
+- 站点根目录建议放一个空的 `.nojekyll` 文件（GitHub Pages 用来关闭 Jekyll 处理）。
 
 几点注意：
 

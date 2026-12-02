@@ -1,4 +1,4 @@
-# 构建网页版（PWA）产物：release\web\ + release\english-paradise-web.zip
+﻿# 构建网页版（PWA）产物：release\web\ + release\english-paradise-web.zip
 #
 # 为什么要拷贝到英文目录：
 #   和构建 APK 同理，Dart/Flutter 工具链在非 ASCII 路径下偶发奇怪的编码问题，
