@@ -1,0 +1,17 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    avoid_print: true
+    use_super_parameters: true
+
+analyzer:
+  errors:
+    # Flutter 版本迭代时部分 API 仅标记为废弃，不必阻断构建
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**

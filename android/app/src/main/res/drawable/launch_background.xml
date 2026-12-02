@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modify this file to customize your launch splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/launch_bg" />
+
+    <!-- Android 12 以下以系统图标 + 米色底过渡；12+ 由系统 SplashScreen 处理。 -->
+</layer-list>

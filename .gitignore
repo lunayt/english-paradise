@@ -1,0 +1,37 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/*.jks
+android/app/*.jks
+*.keystore
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/ephemeral/
+ios/Runner.xcworkspace/xcuserdata/
+ios/Runner.xcodeproj/xcuserdata/
+
+# 发布产物（本地保留，不入库）
+release/*.apk
+# 网页版产物单独走 gh-pages 分支发布，不进源码仓库（体积大且随时可重建）
+release/web/
+release/*.zip
+
+# 工具临时输出
+tools/seed_raw.json
+tools/meta_raw.json
+tools/seed_err.log

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modify this file to customize your launch splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/launch_bg" />
+
+    <!-- 儿童模式固定浅色启动底，跟随系统深色模式会破坏品牌观感。 -->
+</layer-list>

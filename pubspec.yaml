@@ -1,0 +1,40 @@
+name: english_paradise
+description: "英语幼儿乐园：面向小学 1-5 年级的英语启蒙 App，零后端、数据全本地。"
+publish_to: "none"
+version: 1.1.7+9
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.4
+  shared_preferences: ^2.3.2
+  http: ^1.2.2
+  webview_flutter: ^4.9.0
+  fl_chart: ^0.69.0
+  record: 6.2.1
+  just_audio: ^0.9.40
+  permission_handler: ^11.3.1
+  webview_flutter_android: ^4.14.1
+  webview_flutter_wkwebview: ^3.27.2
+  # 网页版要用：localStorage / IndexedDB / getUserMedia / iframe 等浏览器接口
+  web: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/branding/

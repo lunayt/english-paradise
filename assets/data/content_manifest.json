@@ -1,0 +1,854 @@
+{
+  "version": "1.1",
+  "updated_at": "2026-11-30",
+  "categories": [
+    {
+      "key": "song",
+      "name": "儿歌",
+      "icon": "music_note"
+    },
+    {
+      "key": "animation",
+      "name": "动画",
+      "icon": "movie"
+    },
+    {
+      "key": "picturebook",
+      "name": "绘本",
+      "icon": "menu_book"
+    },
+    {
+      "key": "textbook",
+      "name": "教材",
+      "icon": "school"
+    },
+    {
+      "key": "parentchild",
+      "name": "亲子互动",
+      "icon": "family_restroom"
+    }
+  ],
+  "items": [
+    {
+      "id": "song_sss",
+      "title": "Super Simple Songs｜经典英文儿歌（142 集）",
+      "category": "song",
+      "grades": [
+        1,
+        2
+      ],
+      "url": "https://www.bilibili.com/video/BV1Q5iwB7Evd",
+      "cover": "https://i1.hdslb.com/bfs/archive/dda3d6680068a8deb89110d8b4ad08e4f6731fe9.jpg",
+      "duration": 6974,
+      "episodes": 66,
+      "tags": [
+        "儿歌",
+        "磨耳朵",
+        "韵律"
+      ],
+      "stages": [
+        "enlightenment",
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "song_abc",
+      "title": "26 个字母歌｜A–Z 双语完整版",
+      "category": "song",
+      "grades": [
+        1,
+        2
+      ],
+      "url": "https://www.bilibili.com/video/BV1hqZxBKED4",
+      "cover": "https://i2.hdslb.com/bfs/archive/ca20eb51800dc630ae99dc4ee3ef00ed1663c6a1.jpg",
+      "duration": 1170,
+      "episodes": 1,
+      "tags": [
+        "字母歌",
+        "自然拼读",
+        "双语"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "song_cocomelon",
+      "title": "CoComelon｜英文儿歌动画合集",
+      "category": "song",
+      "grades": [
+        1,
+        2
+      ],
+      "url": "https://www.bilibili.com/video/BV1AgouY7EFE",
+      "cover": "https://i0.hdslb.com/bfs/archive/111838c45c8b52db6e7d546ab55edf9f7438fe7b.png",
+      "duration": 8450,
+      "episodes": 37,
+      "tags": [
+        "儿歌",
+        "动画",
+        "启蒙"
+      ],
+      "stages": [
+        "enlightenment",
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "song_hello",
+      "title": "Hello Hello｜幼儿英语问候儿歌",
+      "category": "song",
+      "grades": [
+        1
+      ],
+      "url": "https://www.bilibili.com/video/BV1PKdFByE2P",
+      "cover": "https://i2.hdslb.com/bfs/archive/02cf003b99dd77c5336ac2d2217f9ca4e640ae53.jpg",
+      "duration": 72,
+      "episodes": 1,
+      "tags": [
+        "问候语",
+        "跟唱",
+        "儿歌"
+      ],
+      "stages": [
+        "enlightenment",
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "song_phonics",
+      "title": "Phonics Song｜自然拼读字母歌",
+      "category": "song",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "url": "https://www.bilibili.com/video/BV1sQ4y1X73F",
+      "cover": "https://i2.hdslb.com/bfs/archive/6f86eee3dcdd9d1e1c36625166f87acc92b7d22f.jpg",
+      "duration": 180,
+      "episodes": 1,
+      "tags": [
+        "自然拼读",
+        "字母音",
+        "儿歌"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "song_mothergoose",
+      "title": "鹅妈妈童谣 Mother Goose｜英文经典童谣",
+      "category": "song",
+      "grades": [],
+      "url": "https://www.bilibili.com/video/BV1tP411M7ie",
+      "cover": "https://i1.hdslb.com/bfs/archive/526beddcd53af4c278224b7c589b726411bc4b21.jpg",
+      "duration": 9127,
+      "episodes": 111,
+      "tags": [
+        "童谣",
+        "磨耳朵",
+        "经典"
+      ],
+      "stages": [
+        "enlightenment",
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "song_lullaby",
+      "title": "英文哄睡儿歌｜ABC 字母歌 + 摇篮曲（1 小时）",
+      "category": "song",
+      "grades": [],
+      "url": "https://www.bilibili.com/video/BV1EMUNBAEb9",
+      "cover": "https://i0.hdslb.com/bfs/archive/ea4ece5bd2bedebdaef54a23242b9efff4466466.jpg",
+      "duration": 3594,
+      "episodes": 1,
+      "tags": [
+        "睡前",
+        "哄睡",
+        "磨耳朵"
+      ],
+      "stages": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "song_shapes",
+      "title": "形状与颜色英文儿歌合集｜Nursery Rhymes",
+      "category": "song",
+      "grades": [],
+      "url": "https://www.bilibili.com/video/BV1RN7Y6fEAZ",
+      "cover": "https://i0.hdslb.com/bfs/archive/c8a56c85e5ccb4986aa7e00fdd3d0bcd0ef2f849.jpg",
+      "duration": 2292,
+      "episodes": 1,
+      "tags": [
+        "形状",
+        "颜色",
+        "儿歌"
+      ],
+      "stages": [
+        "enlightenment",
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "anim_penelope",
+      "title": "蓝色小考拉 Penelope｜英语启蒙动画（54 集）",
+      "category": "animation",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "url": "https://www.bilibili.com/video/BV18S421A7Hx",
+      "cover": "https://i0.hdslb.com/bfs/archive/0b969534849c139f82668e75d53045b520bdf447.jpg",
+      "duration": 16450,
+      "episodes": 54,
+      "tags": [
+        "英语启蒙",
+        "日常动作",
+        "中英字幕"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "anim_peppa",
+      "title": "小猪佩奇 Peppa Pig S1E01｜Muddy Puddles 泥坑",
+      "category": "animation",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "url": "https://www.bilibili.com/video/BV1yW411b7jB",
+      "cover": "https://i1.hdslb.com/bfs/archive/be45f273b3dd3e6dd1ac76d538c1e4087ddfa5bd.jpg",
+      "duration": 295,
+      "episodes": 1,
+      "tags": [
+        "动画",
+        "英文字幕",
+        "家庭生活"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "anim_alphablocks",
+      "title": "Alphablocks 字母积木｜自然拼读动画",
+      "category": "animation",
+      "grades": [
+        2,
+        3,
+        4
+      ],
+      "url": "https://www.bilibili.com/video/BV1Av2oBUEGA",
+      "cover": "https://i0.hdslb.com/bfs/archive/398f54f7a317eaa72a3c0c6bddd7229c2bb5ef7f.jpg",
+      "duration": 24106,
+      "episodes": 89,
+      "tags": [
+        "自然拼读",
+        "字母音",
+        "动画"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "anim_bigmuzzy",
+      "title": "Big Muzzy｜BBC 经典英语启蒙动画（48 集）",
+      "category": "animation",
+      "grades": [
+        3,
+        4,
+        5
+      ],
+      "url": "https://www.bilibili.com/video/BV1ah411o7GN",
+      "cover": "https://i2.hdslb.com/bfs/archive/ff8a7a74b123d871f24360f1b2bc74220e4ed8ce.jpg",
+      "duration": 45004,
+      "episodes": 48,
+      "tags": [
+        "经典动画",
+        "句型",
+        "慢速英语"
+      ]
+    },
+    {
+      "id": "anim_caillou",
+      "title": "卡由 Caillou｜英语动画 1–5 季",
+      "category": "animation",
+      "grades": [
+        2,
+        3,
+        4
+      ],
+      "url": "https://www.bilibili.com/video/BV1jHq6YrEYY",
+      "cover": "https://i1.hdslb.com/bfs/archive/66c46fc9a8073069373fcabba383d2b41d3a80aa.png",
+      "duration": 63493,
+      "episodes": 97,
+      "tags": [
+        "动画",
+        "英文字幕",
+        "日常生活"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "anim_didisday",
+      "title": "Didi's Day｜Didi 狗的一天（31 集）",
+      "category": "animation",
+      "grades": [],
+      "url": "https://www.bilibili.com/video/BV1Vv41187JN",
+      "cover": "https://i0.hdslb.com/bfs/archive/d04a63733f30270bf310760a2f276d9e55518980.jpg",
+      "duration": 4425,
+      "episodes": 31,
+      "tags": [
+        "低幼启蒙",
+        "日常表达",
+        "中英字幕"
+      ],
+      "stages": [
+        "enlightenment",
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "anim_yakkadee",
+      "title": "Yakka Dee 雅克迪｜BBC 低幼开口动画",
+      "category": "animation",
+      "grades": [],
+      "url": "https://www.bilibili.com/video/BV1rS411A7eW",
+      "cover": "https://i2.hdslb.com/bfs/archive/5ed6dee03f5a4aa762257659b4dff2a0ef5aaf97.png",
+      "duration": 3702,
+      "episodes": 12,
+      "tags": [
+        "BBC",
+        "词汇启蒙",
+        "开口说"
+      ],
+      "stages": [
+        "enlightenment",
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "anim_maisy",
+      "title": "小鼠波波 Maisy｜英文原版低幼动画",
+      "category": "animation",
+      "grades": [],
+      "url": "https://www.bilibili.com/video/BV1dG411u7SF",
+      "cover": "https://i2.hdslb.com/bfs/archive/008460065cbe674d6a29cd3acaaa0d0384c3b9b1.png",
+      "duration": 1926,
+      "episodes": 6,
+      "tags": [
+        "Maisy",
+        "低幼动画",
+        "日常生活"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "book_caterpillar",
+      "title": "The Very Hungry Caterpillar｜好饿的毛毛虫",
+      "category": "picturebook",
+      "grades": [
+        1,
+        2
+      ],
+      "url": "https://www.bilibili.com/video/BV1tb4y1d7ge",
+      "cover": "https://i2.hdslb.com/bfs/archive/797f5c86c45c7c8d49142ea41f42474f952bd488.jpg",
+      "duration": 191,
+      "episodes": 1,
+      "tags": [
+        "绘本",
+        "星期与数字",
+        "Eric Carle"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "book_brownbear",
+      "title": "Brown Bear, Brown Bear, What Do You See?",
+      "category": "picturebook",
+      "grades": [
+        1,
+        2
+      ],
+      "url": "https://www.bilibili.com/video/BV1Aq4y1j7Kj",
+      "cover": "https://i0.hdslb.com/bfs/archive/dd94b21288dc9812ed4e01b99c69e7c45597cab6.jpg",
+      "duration": 188,
+      "episodes": 1,
+      "tags": [
+        "绘本",
+        "动物",
+        "颜色"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "book_liaocai",
+      "title": "廖彩杏英文绘本｜歌唱版（25 集）",
+      "category": "picturebook",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "url": "https://www.bilibili.com/video/BV1mb4y1i7kp",
+      "cover": "https://i2.hdslb.com/bfs/archive/80ca8a6343bd793825e9863f3aae7225ff52f0dc.png",
+      "duration": 4033,
+      "episodes": 25,
+      "tags": [
+        "绘本",
+        "歌谣",
+        "磨耳朵"
+      ],
+      "stages": [
+        "enlightenment",
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "book_oxfordtree",
+      "title": "牛津树 Stage 1｜中英双语精读",
+      "category": "picturebook",
+      "grades": [
+        2,
+        3
+      ],
+      "url": "https://www.bilibili.com/video/BV1qW4y1M7tw",
+      "cover": "https://i2.hdslb.com/bfs/archive/eac15db8564bbc5fd7a4aff02626bbe73d815bde.jpg",
+      "duration": 272,
+      "episodes": 1,
+      "tags": [
+        "分级阅读",
+        "牛津树",
+        "亲子共读"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "book_deerzoo",
+      "title": "Dear Zoo｜英文绘本朗读",
+      "category": "picturebook",
+      "grades": [
+        1,
+        2
+      ],
+      "url": "https://www.bilibili.com/video/BV19v411j7dV",
+      "cover": "https://i1.hdslb.com/bfs/archive/b71570a1c5d6901c2f69bb896adad6d4f4176e8e.jpg",
+      "duration": 144,
+      "episodes": 1,
+      "tags": [
+        "绘本",
+        "动物",
+        "翻翻书"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "book_raz",
+      "title": "RAZ AA 级｜真人唱读（50 集）",
+      "category": "picturebook",
+      "grades": [
+        1,
+        2
+      ],
+      "url": "https://www.bilibili.com/video/BV1XM411n7kU",
+      "cover": "https://i1.hdslb.com/bfs/archive/0fe87ed9bf68e7b2129069396218d74f5309eee1.png",
+      "duration": 3270,
+      "episodes": 50,
+      "tags": [
+        "分级阅读",
+        "RAZ",
+        "唱读"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "book_42",
+      "title": "英文原版绘本朗读｜42 本精选",
+      "category": "picturebook",
+      "grades": [
+        3,
+        4,
+        5
+      ],
+      "url": "https://www.bilibili.com/video/BV1YA411n7Pz",
+      "cover": "https://i2.hdslb.com/bfs/archive/cfc9ca9c9af0bd0a7d1361f17f339c6de1a28e70.jpg",
+      "duration": 15828,
+      "episodes": 42,
+      "tags": [
+        "绘本合集",
+        "原版朗读",
+        "睡前故事"
+      ]
+    },
+    {
+      "id": "book_heinemann",
+      "title": "海尼曼 GK｜英语分级阅读开口神器",
+      "category": "picturebook",
+      "grades": [
+        1
+      ],
+      "url": "https://www.bilibili.com/video/BV1J2P5ekExp",
+      "cover": "https://i1.hdslb.com/bfs/archive/ac13dfe96854ba7acfb6694a8eed809ac58b3fb9.png",
+      "duration": 2662,
+      "episodes": 70,
+      "tags": [
+        "分级阅读",
+        "海尼曼",
+        "GK"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "book_pearson",
+      "title": "培生儿童英语分级阅读｜1–6 级",
+      "category": "picturebook",
+      "grades": [
+        1
+      ],
+      "url": "https://www.bilibili.com/video/BV1qA411i7yT",
+      "cover": "https://i1.hdslb.com/bfs/archive/f53a711da655b3a2ebb6389f95274c28e9a78e41.jpg",
+      "duration": 11067,
+      "episodes": 90,
+      "tags": [
+        "分级阅读",
+        "培生",
+        "亲子共读"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "tb_pep1",
+      "title": "人教版新起点 一年级上册｜课文动画",
+      "category": "textbook",
+      "grades": [
+        1
+      ],
+      "url": "https://www.bilibili.com/video/BV1Fm4y1F7m6",
+      "cover": "https://i2.hdslb.com/bfs/archive/0dfeaa41d7a783aa051a15cc6180490288b059cd.png",
+      "duration": 2571,
+      "episodes": 59,
+      "tags": [
+        "课内同步",
+        "人教新起点",
+        "一年级"
+      ]
+    },
+    {
+      "id": "tb_waiyan2",
+      "title": "外研版（一起）二年级上册｜单词与课文动画",
+      "category": "textbook",
+      "grades": [
+        2
+      ],
+      "url": "https://www.bilibili.com/video/BV1Vs4y1h7XH",
+      "cover": "https://i2.hdslb.com/bfs/archive/93d7a309c2e7c5a3e23f8af8945bcde7b58c640c.jpg",
+      "duration": 4477,
+      "episodes": 10,
+      "tags": [
+        "课内同步",
+        "外研版",
+        "二年级"
+      ]
+    },
+    {
+      "id": "tb_pep3",
+      "title": "人教版 PEP 三年级上册｜同步课文动画跟读",
+      "category": "textbook",
+      "grades": [
+        3
+      ],
+      "url": "https://www.bilibili.com/video/BV1bASRYPELz",
+      "cover": "https://i1.hdslb.com/bfs/archive/1dbe4c902a1caadba82365dbedd97920064fd686.png",
+      "duration": 2297,
+      "episodes": 6,
+      "tags": [
+        "课内同步",
+        "PEP",
+        "三年级"
+      ]
+    },
+    {
+      "id": "tb_pep4",
+      "title": "人教版 PEP 四年级上册｜同步精讲",
+      "category": "textbook",
+      "grades": [
+        4
+      ],
+      "url": "https://www.bilibili.com/video/BV1eJ41197Um",
+      "cover": "https://i0.hdslb.com/bfs/archive/c6f0a545922ced543d373b0e5439f3537eedaf4f.jpg",
+      "duration": 38016,
+      "episodes": 43,
+      "tags": [
+        "课内同步",
+        "PEP",
+        "四年级"
+      ]
+    },
+    {
+      "id": "tb_pep5",
+      "title": "人教版 PEP 五年级上册｜课文同步",
+      "category": "textbook",
+      "grades": [
+        5
+      ],
+      "url": "https://www.bilibili.com/video/BV1TZ4y14712",
+      "cover": "https://i1.hdslb.com/bfs/archive/9dfcc071a64d22b987be6699a49d7385b65a0913.png",
+      "duration": 44549,
+      "episodes": 40,
+      "tags": [
+        "课内同步",
+        "PEP",
+        "五年级"
+      ]
+    },
+    {
+      "id": "tb_phonics4",
+      "title": "Oxford Phonics World 4｜牛津自然拼读",
+      "category": "textbook",
+      "grades": [
+        2,
+        3
+      ],
+      "url": "https://www.bilibili.com/video/BV1tDkoYWEkQ",
+      "cover": "https://i1.hdslb.com/bfs/archive/95f468450f60a188ff02784f5c2992f5be8e3116.jpg",
+      "duration": 8723,
+      "episodes": 36,
+      "tags": [
+        "自然拼读",
+        "牛津",
+        "拼读规则"
+      ]
+    },
+    {
+      "id": "tb_phonics1",
+      "title": "Oxford Phonics World｜牛津自然拼读全集",
+      "category": "textbook",
+      "grades": [
+        1,
+        2
+      ],
+      "url": "https://www.bilibili.com/video/BV1jQYSzqEbz",
+      "cover": "https://i2.hdslb.com/bfs/archive/154a7b2a80222bd1d5dd69952cccd3d64ab0d832.jpg",
+      "duration": 36320,
+      "episodes": 10,
+      "tags": [
+        "自然拼读",
+        "牛津",
+        "字母音"
+      ],
+      "stages": [
+        "kindergarten"
+      ]
+    },
+    {
+      "id": "tb_nce1",
+      "title": "新概念英语第一册｜听力跟读课",
+      "category": "textbook",
+      "grades": [
+        4,
+        5
+      ],
+      "url": "https://www.bilibili.com/video/BV1u51iYuEYE",
+      "cover": "https://i1.hdslb.com/bfs/archive/5be0a0398cdccc14d6e520964480a1953dd6ae99.png",
+      "duration": 93448,
+      "episodes": 200,
+      "tags": [
+        "经典教材",
+        "听力跟读",
+        "语法"
+      ]
+    },
+    {
+      "id": "pc_qinghua",
+      "title": "清华幼儿英语语感启蒙｜1–4 年级磨耳朵",
+      "category": "parentchild",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "url": "https://www.bilibili.com/video/BV1UXq5YWEoT",
+      "cover": "https://i2.hdslb.com/bfs/archive/98e9202e1b874279a649bb5ff00804f917893662.jpg",
+      "duration": 20053,
+      "episodes": 20,
+      "tags": [
+        "亲子共学",
+        "磨耳朵",
+        "语感启蒙"
+      ],
+      "stages": [
+        "kindergarten"
+      ],
+      "task": "和孩子一起看 1 集，跟读 3 句日常问候并录音",
+      "sentences": [
+        "Good morning!",
+        "How are you?",
+        "I'm fine, thank you."
+      ]
+    },
+    {
+      "id": "pc_jojo",
+      "title": "Super JoJo 英文儿歌｜亲子跟唱",
+      "category": "parentchild",
+      "grades": [
+        1,
+        2
+      ],
+      "url": "https://www.bilibili.com/video/BV14H4y1g7fg",
+      "cover": "https://i0.hdslb.com/bfs/archive/d60caa90b877c86d2f6407bd7884c2b542d4de44.png",
+      "duration": 33828,
+      "episodes": 32,
+      "tags": [
+        "亲子共学",
+        "儿歌",
+        "跟唱"
+      ],
+      "stages": [
+        "enlightenment",
+        "kindergarten"
+      ],
+      "task": "跟着儿歌一起唱，录下宝贝最喜欢的一句",
+      "sentences": [
+        "Hello, hello, how are you?",
+        "I am fine, thank you.",
+        "Let's sing together!"
+      ]
+    },
+    {
+      "id": "pc_animal",
+      "title": "动物王国大冒险｜英文字幕动画",
+      "category": "parentchild",
+      "grades": [
+        2,
+        3
+      ],
+      "url": "https://www.bilibili.com/video/BV1TM4y1Y7J9",
+      "cover": "https://i1.hdslb.com/bfs/archive/76e04e1c7015743110e093857c17287f68b2558f.png",
+      "duration": 6835,
+      "episodes": 47,
+      "tags": [
+        "亲子共学",
+        "动物单词",
+        "英文字幕"
+      ],
+      "stages": [
+        "kindergarten"
+      ],
+      "task": "找出 3 个动物单词，跟读并录音",
+      "sentences": [
+        "Look at the panda!",
+        "The monkey is funny.",
+        "I like elephants."
+      ]
+    },
+    {
+      "id": "pc_follow",
+      "title": "亲子跟读练习｜今天的 3 句口语",
+      "category": "parentchild",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "url": "https://www.bilibili.com/video/BV1UdYYeJEE6",
+      "cover": "https://i0.hdslb.com/bfs/archive/d8bb61022ee4429ab20e24b981fd26fb607d9ec7.jpg",
+      "duration": 24,
+      "episodes": 1,
+      "tags": [
+        "亲子共学",
+        "口语跟读",
+        "每日一句"
+      ],
+      "stages": [
+        "enlightenment",
+        "kindergarten"
+      ],
+      "task": "长按麦克风，跟读今天的 3 句话",
+      "sentences": [
+        "What's your name?",
+        "My name is Amy.",
+        "Nice to meet you!"
+      ]
+    },
+    {
+      "id": "pc_tpr",
+      "title": "TPR 指令儿歌｜带娃做全身操",
+      "category": "parentchild",
+      "grades": [],
+      "url": "https://www.bilibili.com/video/BV1nu411S7yc",
+      "cover": "https://i0.hdslb.com/bfs/archive/d12c723f2d836668002bc63774d25b28249bfa36.png",
+      "duration": 1838,
+      "episodes": 18,
+      "tags": [
+        "TPR",
+        "亲子互动",
+        "动作儿歌"
+      ],
+      "stages": [
+        "enlightenment",
+        "kindergarten"
+      ],
+      "task": "跟着儿歌做动作，边做边说出 3 个指令",
+      "sentences": [
+        "Clap your hands.",
+        "Stand up!",
+        "Touch your nose."
+      ]
+    },
+    {
+      "id": "pc_morning",
+      "title": "幼儿英语启蒙绘本｜早上好（一句英文一句中文）",
+      "category": "parentchild",
+      "grades": [],
+      "url": "https://www.bilibili.com/video/BV1SoFzz2EQU",
+      "cover": "https://i0.hdslb.com/bfs/archive/148db4dacd793191de103daec5cbf9bb17e41a78.jpg",
+      "duration": 3737,
+      "episodes": 2,
+      "tags": [
+        "亲子共读",
+        "日常表达",
+        "双语"
+      ],
+      "stages": [
+        "enlightenment",
+        "kindergarten"
+      ],
+      "task": "看 1 集，和孩子跟读 3 句早上用语",
+      "sentences": [
+        "Good morning!",
+        "I like apples.",
+        "Let's go!"
+      ]
+    }
+  ]
+}
