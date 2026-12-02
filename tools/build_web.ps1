@@ -11,7 +11,12 @@
 
 param(
     # 站点根路径：根域名部署用 "/"，子路径部署用 "/仓库名/"。
-    [string]$BaseHref = "/"
+    [string]$BaseHref = "/",
+    # 产物目录（相对项目根）：默认 release\web；发布到子路径时可另存一份，
+    # 这样本地预览那份（base-href "/"）不会被覆盖。
+    [string]$OutDir = "",
+    # 不生成 zip（发布到 GitHub Pages 时用不到）
+    [switch]$NoZip
 )
 
 $ErrorActionPreference = "Stop"
@@ -19,7 +24,11 @@ $ErrorActionPreference = "Stop"
 $root = Split-Path -Parent $PSScriptRoot
 $work = "D:\dev\english_paradise_web"
 $releaseDir = Join-Path $root "release"
-$webOut = Join-Path $releaseDir "web"
+$webOut = if ([string]::IsNullOrEmpty($OutDir)) {
+    Join-Path $releaseDir "web"
+} else {
+    Join-Path $root $OutDir
+}
 $zipOut = Join-Path $releaseDir "english-paradise-web.zip"
 
 $flutter = (Get-Command flutter -ErrorAction SilentlyContinue).Source
@@ -65,16 +74,23 @@ try {
     Get-ChildItem -Path $webOut -Force | Remove-Item -Recurse -Force
     Copy-Item (Join-Path $built "*") $webOut -Recurse -Force
 
-    Write-Host "==> Packaging zip for upload"
-    if (Test-Path $zipOut) { Remove-Item -Force $zipOut }
-    Compress-Archive -Path (Join-Path $webOut "*") -DestinationPath $zipOut
+    if ($NoZip) {
+        Write-Host ""
+        Write-Host "==> Build succeeded"
+        Write-Host "    目录：$webOut（base-href $BaseHref）"
+    }
+    else {
+        Write-Host "==> Packaging zip for upload"
+        if (Test-Path $zipOut) { Remove-Item -Force $zipOut }
+        Compress-Archive -Path (Join-Path $webOut "*") -DestinationPath $zipOut
 
-    $size = [math]::Round((Get-Item $zipOut).Length / 1MB, 2)
-    Write-Host ""
-    Write-Host "==> Build succeeded"
-    Write-Host "    目录：$webOut"
-    Write-Host "    压缩包：$zipOut ($size MB)"
-    Write-Host "    本地预览：powershell -ExecutionPolicy Bypass -File tools\serve_web.ps1"
+        $size = [math]::Round((Get-Item $zipOut).Length / 1MB, 2)
+        Write-Host ""
+        Write-Host "==> Build succeeded"
+        Write-Host "    目录：$webOut"
+        Write-Host "    压缩包：$zipOut ($size MB)"
+        Write-Host "    本地预览：powershell -ExecutionPolicy Bypass -File tools\serve_web.ps1"
+    }
 }
 finally {
     Pop-Location

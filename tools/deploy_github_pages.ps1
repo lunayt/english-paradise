@@ -27,7 +27,7 @@ param(
 $ErrorActionPreference = "Stop"
 
 $root = Split-Path -Parent $PSScriptRoot
-$webOut = Join-Path $root "release\web"
+$webOut = Join-Path $root "release\web-pages"
 $siteDir = "D:\dev\english_paradise_pages"
 
 function Invoke-Step($text, [scriptblock]$action) {
@@ -57,7 +57,8 @@ gh auth setup-git | Out-Null
 # 2) 构建（子路径部署必须指定 base-href，否则资源 404 白屏）
 if (-not $SkipBuild) {
     Invoke-Step "构建网页版（base-href /$Repo/）" {
-        & powershell -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot "build_web.ps1") -BaseHref "/$Repo/"
+        & powershell -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot "build_web.ps1") `
+            -BaseHref "/$Repo/" -OutDir "release\web-pages" -NoZip
     }
 }
 if (-not (Test-Path (Join-Path $webOut "index.html"))) {

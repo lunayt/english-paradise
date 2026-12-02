@@ -29,6 +29,7 @@ ios/Runner.xcodeproj/xcuserdata/
 release/*.apk
 # 网页版产物单独走 gh-pages 分支发布，不进源码仓库（体积大且随时可重建）
 release/web/
+release/web-pages/
 release/*.zip
 
 # 工具临时输出
